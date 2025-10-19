@@ -1,0 +1,23 @@
+#m{
+    color: rgb(2, 102, 102);
+    font-size: 30px;
+}
+body{
+    background-image: url(./mo.jpg);
+    width: 500px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: rgb(136, 255, 249);
+}
+#mm{
+    color: rgb(2, 102, 102);
+    font-size: 30px;
+}
+#mmm{
+    color: rgb(2, 102, 102);
+    font-size: 30px;
+}
+#mo{
+    color: rgb(2, 102, 102);
+    font-size: 30px;
+}
